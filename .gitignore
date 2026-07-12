@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node
+node_modules/
+.expo/
+dist/
+web-build/
+
+# Local data (sqlite db, uploaded photos, generated meshes/textures)
+data/db/*.sqlite3
+data/storage/*
+!data/storage/.gitkeep
+
+# Env
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Runtime logs / generated artifacts
+*.log
+expo-qr.png
